@@ -18,6 +18,8 @@ set(PROJECT_SOURCES
         src/core/Transform.h
         src/core/MathUtils.c
         src/core/MathUtils.h
+        src/geo/Ray.c
+        src/geo/Ray.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -40,6 +42,8 @@ add_executable(Matrix3 testing/test_Matrix3.c)
 add_executable(Quaternion testing/test_Quaternion.c)
 add_executable(MathUtils testing/test_MathUtils.c)
 add_executable(Transform testing/test_Transform.c)
+add_executable(Ray testing/test_Ray.c)
+
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
 target_link_libraries(Matrix4 PRIVATE cmaths)
@@ -47,3 +51,4 @@ target_link_libraries(Matrix3 PRIVATE cmaths)
 target_link_libraries(Quaternion PRIVATE cmaths)
 target_link_libraries(MathUtils PRIVATE cmaths)
 target_link_libraries(Transform PRIVATE cmaths)
+target_link_libraries(Ray PRIVATE cmaths)
