@@ -12,6 +12,8 @@ set(PROJECT_SOURCES
         src/Matrix4.h
         src/Matrix3.c
         src/Matrix3.h
+        src/Quaternion.c
+        src/Quaternion.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -31,7 +33,9 @@ add_executable(Vector3 testing/test_Vector3.c)
 add_executable(Vector2 testing/test_Vector2.c)
 add_executable(Matrix4 testing/test_Matrix4.c)
 add_executable(Matrix3 testing/test_Matrix3.c)
+add_executable(Quaternion testing/test_Quaternion.c)
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
 target_link_libraries(Matrix4 PRIVATE cmaths)
 target_link_libraries(Matrix3 PRIVATE cmaths)
+target_link_libraries(Quaternion PRIVATE cmaths)
