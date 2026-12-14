@@ -8,11 +8,11 @@
 void Vector3_Print(Vector3 v) {
     printf("(%f, %f, %f)", v.x, v.y, v.z);
 }
-float Vector3_Size(Vector3 v) {
+float Vector3_Len(Vector3 v) {
     return sqrt(v.x * v.x + v.y * v.y + v.z * v.z);
 }
 float Vector3_Distance(Vector3 a, Vector3 b) {
-    return Vector3_Size(Vector3_Sub(b, a));
+    return Vector3_Len(Vector3_Sub(b, a));
 }
 Vector3 Vector3_Add(Vector3 a, Vector3 b) {
     return Vector3(a.x + b.x, a.y + b.y, a.z + b.z);
@@ -43,7 +43,7 @@ float Vector3_Dot(Vector3 a, Vector3 b) {
     return a.x * b.x + a.y * b.y + a.z * b.z;
 }
 Vector3 Vector3_Normalize(Vector3 v) {
-    float size = Vector3_Size(v);
+    float size = Vector3_Len(v);
     return Vector3(v.x / size, v.y / size, v.z / size);
 }
 Vector3 Vector3_Lerp(Vector3 a, Vector3 b, float t) {

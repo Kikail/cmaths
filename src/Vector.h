@@ -15,7 +15,7 @@ typedef struct {
 }Vector3;
 
 void Vector3_Print(Vector3 v);
-float Vector3_Size(Vector3 v);
+float Vector3_Len(Vector3 v);
 float Vector3_Distance(Vector3 a, Vector3 b);
 Vector3 Vector3_Add(Vector3 a, Vector3 b);
 Vector3 Vector3_Sub(Vector3 a, Vector3 b);
