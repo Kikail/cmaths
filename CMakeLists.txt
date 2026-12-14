@@ -4,8 +4,8 @@ project(cmaths C)
 set(CMAKE_C_STANDARD 11)
 
 set(PROJECT_SOURCES
-        src/Vector.h
-        src/Vector.c
+        src/Vector3.h
+        src/Vector3.c
 )
 
 find_library(MATH_LIBRARY m)

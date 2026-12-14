@@ -2,7 +2,7 @@
 // Created by killian on 12/7/26.
 //
 #include <stdio.h>
-#include "Vector.h"
+#include "Vector3.h"
 #include <math.h>
 
 void Vector3_Print(Vector3 v) {
