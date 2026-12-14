@@ -20,6 +20,8 @@ set(PROJECT_SOURCES
         src/core/MathUtils.h
         src/geo/Ray.c
         src/geo/Ray.h
+        src/geo/AABB.c
+        src/geo/AABB.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -43,6 +45,7 @@ add_executable(Quaternion testing/test_Quaternion.c)
 add_executable(MathUtils testing/test_MathUtils.c)
 add_executable(Transform testing/test_Transform.c)
 add_executable(Ray testing/test_Ray.c)
+add_executable(AABB testing/test_AABB.c)
 
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
@@ -52,3 +55,4 @@ target_link_libraries(Quaternion PRIVATE cmaths)
 target_link_libraries(MathUtils PRIVATE cmaths)
 target_link_libraries(Transform PRIVATE cmaths)
 target_link_libraries(Ray PRIVATE cmaths)
+target_link_libraries(AABB PRIVATE cmaths)
