@@ -2,8 +2,8 @@
 // Created by killian on 12/7/26.
 //
 
-#ifndef CMATHS_VECTOR_H
-#define CMATHS_VECTOR_H
+#ifndef CMATHS_VECTOR3_H
+#define CMATHS_VECTOR3_H
 
 #include <stdbool.h>
 
@@ -36,7 +36,6 @@ Vector3 Vector3_Cross(Vector3 a, Vector3 b);
 float Vector3_Dot(Vector3 a, Vector3 b);
 Vector3 Vector3_Normalize(Vector3 v);
 Vector3 Vector3_Lerp(Vector3 a, Vector3 b, float t);
-
 float Vector3_LenSquared(Vector3 v);
 Vector3 Vector3_Reflect(Vector3 v, Vector3 n);
 Vector3 Vector3_Project(Vector3 v, Vector3 onto);
@@ -49,4 +48,4 @@ Vector3 Vector3_Min(Vector3 a, Vector3 b);
 Vector3 Vector3_Max(Vector3 a, Vector3 b);
 bool Vector3_EqualsApprox(Vector3 a, Vector3 b, float epsilon);
 
-#endif //CMATHS_VECTOR_H
+#endif //CMATHS_VECTOR3_H

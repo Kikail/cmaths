@@ -6,6 +6,8 @@ set(CMAKE_C_STANDARD 11)
 set(PROJECT_SOURCES
         src/Vector3.h
         src/Vector3.c
+        src/Vector2.c
+        src/Vector2.c
 )
 
 find_library(MATH_LIBRARY m)
@@ -21,5 +23,7 @@ target_include_directories(cmaths PUBLIC
         $<INSTALL_INTERFACE:include>
 )
 
-add_executable(Vector testing/test_Vector.c)
-target_link_libraries(Vector PRIVATE cmaths)
+add_executable(Vector3 testing/test_Vector3.c)
+add_executable(Vector2 testing/test_Vector2.c)
+target_link_libraries(Vector3 PRIVATE cmaths)
+target_link_libraries(Vector2 PRIVATE cmaths)
