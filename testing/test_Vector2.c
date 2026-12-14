@@ -1,4 +1,4 @@
-#include "../src/Vector2.h"
+#include "../src/core/Vector2.h"
 #include <stdio.h>
 #include <stdlib.h>
 

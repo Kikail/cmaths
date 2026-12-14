@@ -1,4 +1,4 @@
-#include "../src/Matrix4.h"
+#include "../src/core/Matrix4.h"
 #include <stdio.h>
 #include <stdlib.h>
 

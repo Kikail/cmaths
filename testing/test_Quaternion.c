@@ -1,4 +1,4 @@
-#include "../src/Quaternion.h"
+#include "../src/core/Quaternion.h"
 #include <stdio.h>
 #include <stdlib.h>
 

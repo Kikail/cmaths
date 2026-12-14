@@ -4,16 +4,20 @@ project(cmaths C)
 set(CMAKE_C_STANDARD 11)
 
 set(PROJECT_SOURCES
-        src/Vector3.h
-        src/Vector3.c
-        src/Vector2.c
-        src/Vector2.c
-        src/Matrix4.c
-        src/Matrix4.h
-        src/Matrix3.c
-        src/Matrix3.h
-        src/Quaternion.c
-        src/Quaternion.h
+        src/core/Vector3.h
+        src/core/Vector3.c
+        src/core/Vector2.c
+        src/core/Vector2.c
+        src/core/Matrix4.c
+        src/core/Matrix4.h
+        src/core/Matrix3.c
+        src/core/Matrix3.h
+        src/core/Quaternion.c
+        src/core/Quaternion.h
+        src/core/Transform.c
+        src/core/Transform.h
+        src/core/MathUtils.c
+        src/core/MathUtils.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -34,8 +38,12 @@ add_executable(Vector2 testing/test_Vector2.c)
 add_executable(Matrix4 testing/test_Matrix4.c)
 add_executable(Matrix3 testing/test_Matrix3.c)
 add_executable(Quaternion testing/test_Quaternion.c)
+add_executable(MathUtils testing/test_MathUtils.c)
+add_executable(Transform testing/test_Transform.c)
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
 target_link_libraries(Matrix4 PRIVATE cmaths)
 target_link_libraries(Matrix3 PRIVATE cmaths)
 target_link_libraries(Quaternion PRIVATE cmaths)
+target_link_libraries(MathUtils PRIVATE cmaths)
+target_link_libraries(Transform PRIVATE cmaths)

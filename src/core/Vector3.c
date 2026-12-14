@@ -6,7 +6,7 @@
 #include <math.h>
 
 void Vector3_Print(Vector3 v) {
-    printf("(%f, %f, %f)", v.x, v.y, v.z);
+    printf("(%f, %f, %f)", v.x + 0.0f, v.y + 0.0f, v.z + 0.0f);
 }
 float Vector3_Len(Vector3 v) {
     return sqrtf(v.x * v.x + v.y * v.y + v.z * v.z);
