@@ -2,7 +2,7 @@
 #define CMATHS_AABB_H
 
 #include <stdbool.h>
-#include "core/Vector.h"
+#include "core/Vector3.h"
 #include "core/Matrix4.h"
 #include "Ray.h"
 
