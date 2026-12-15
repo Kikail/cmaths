@@ -3,7 +3,7 @@
 //
 #include <stdio.h>
 #include "AABB.h"
-
+#include "Sphere.h"
 #include <math.h>
 
 #include "core/MathUtils.h"
@@ -58,6 +58,13 @@ bool AABB_IntersectsAABB(AABB a, AABB b) {
     return (a.min.x <= b.max.x && a.max.x >= b.min.x) &&
            (a.min.y <= b.max.y && a.max.y >= b.min.y) &&
            (a.min.z <= b.max.z && a.max.z >= b.min.z);
+}
+
+bool AABB_IntersectsSphere(Sphere s, AABB box) {
+    Vector3 closest = AABB_ClosestPoint(box, s.center);
+    float distSq = Vector3_LenSquared(Vector3_Sub(s.center, closest));
+    float r = fmaxf(0.0f, s.radius);
+    return distSq <= r * r;
 }
 
 bool AABB_IntersectsRay(AABB box, Ray ray, Ray* normalRay) {

@@ -6,7 +6,9 @@
 #include "core/Matrix4.h"
 #include "Ray.h"
 
-typedef struct {
+typedef struct Sphere Sphere;
+
+typedef struct AABB {
     Vector3 min;
     Vector3 max;
 } AABB;
@@ -23,6 +25,7 @@ Vector3 AABB_ClosestPoint(AABB box, Vector3 point);
 
 bool AABB_ContainsPoint(AABB box, Vector3 point);
 bool AABB_IntersectsAABB(AABB a, AABB b);
+bool AABB_IntersectsSphere(Sphere s, AABB box);
 bool AABB_IntersectsRay(AABB box, Ray ray, Ray* normalRay);
 
 AABB AABB_Merge(AABB a, AABB b);

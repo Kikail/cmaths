@@ -22,6 +22,8 @@ set(PROJECT_SOURCES
         src/geo/Ray.h
         src/geo/AABB.c
         src/geo/AABB.h
+        src/geo/Sphere.c
+        src/geo/Sphere.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -46,7 +48,9 @@ add_executable(MathUtils testing/test_MathUtils.c)
 add_executable(Transform testing/test_Transform.c)
 add_executable(Ray testing/test_Ray.c)
 add_executable(AABB testing/test_AABB.c)
+add_executable(Sphere testing/test_Sphere.c)
 
+target_link_libraries(Sphere PRIVATE cmaths)
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
 target_link_libraries(Matrix4 PRIVATE cmaths)
