@@ -24,6 +24,12 @@ set(PROJECT_SOURCES
         src/geo/AABB.h
         src/geo/Sphere.c
         src/geo/Sphere.h
+        src/geo/Box2D.c
+        src/geo/Box2D.h
+        src/geo/Circle.c
+        src/geo/Circle.h
+        src/geo/Ray2D.c
+        src/geo/Ray2D.h
 )
 
 find_library(MATH_LIBRARY m)
@@ -49,7 +55,9 @@ add_executable(Transform testing/test_Transform.c)
 add_executable(Ray testing/test_Ray.c)
 add_executable(AABB testing/test_AABB.c)
 add_executable(Sphere testing/test_Sphere.c)
+add_executable(Shapes2D testing/test_2d.c)
 
+target_link_libraries(Shapes2D PRIVATE cmaths)
 target_link_libraries(Sphere PRIVATE cmaths)
 target_link_libraries(Vector3 PRIVATE cmaths)
 target_link_libraries(Vector2 PRIVATE cmaths)
