@@ -81,3 +81,58 @@ float Math_LerpAngleRad(float a, float b, float t) {
 bool Math_EqualsApprox(float a, float b, float epsilon) {
     return fabsf(a - b) <= epsilon;
 }
+float Math_EaseInOutQuad(float t) {
+    if (t <= 0.0f) {
+        return 0.0f;
+    }
+    if (t >= 1.0f) {
+        return 1.0f;
+    }
+    if (t < 0.5f) {
+        return 2.0f * t * t;
+    }
+    float u = -2.0f * t + 2.0f;
+    return 1.0f - (u * u) * 0.5f;
+}
+
+float Math_EaseOutCubic(float t) {
+    if (t <= 0.0f) {
+        return 0.0f;
+    }
+    if (t >= 1.0f) {
+        return 1.0f;
+    }
+    float u = 1.0f - t;
+    return 1.0f - u * u * u;
+}
+
+float Math_MoveTowards(float current, float target, float maxDelta) {
+    float delta = target - current;
+    float absDelta = fabsf(delta);
+
+    if (absDelta <= maxDelta || maxDelta < 0.0f) {
+        return target;
+    }
+
+    return current + (delta > 0.0f ? maxDelta : -maxDelta);
+}
+
+float Math_PingPong(float t, float length) {
+    if (length <= 1e-8f) {
+        return 0.0f;
+    }
+    float twoLen = 2.0f * length;
+    float mod = fmodf(t, twoLen);
+    if (mod < 0.0f) {
+        mod += twoLen;
+    }
+    return length - fabsf(mod - length);
+}
+
+float Math_WrapAngle(float angleRad) {
+    float wrapped = fmodf(angleRad + CMATHS_PI, CMATHS_TWO_PI);
+    if (wrapped < 0.0f) {
+        wrapped += CMATHS_TWO_PI;
+    }
+    return wrapped - CMATHS_PI;
+}

@@ -22,5 +22,10 @@ float Math_MoveToward(float current, float target, float maxDelta);
 float Math_WrapAngleRad(float angleRad);
 float Math_LerpAngleRad(float a, float b, float t);
 bool Math_EqualsApprox(float a, float b, float epsilon);
+float Math_EaseInOutQuad(float t);
+float Math_EaseOutCubic(float t);
+float Math_MoveTowards(float current, float target, float maxDelta);
+float Math_PingPong(float t, float length);
+float Math_WrapAngle(float angleRad);
 
 #endif
