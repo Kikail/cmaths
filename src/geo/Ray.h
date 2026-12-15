@@ -4,7 +4,7 @@
 #include <stdbool.h>
 #include "core/Vector3.h"
 
-typedef struct {
+typedef struct Ray {
     Vector3 origin;
     Vector3 direction;
     float length;

@@ -5,7 +5,7 @@
 #include "Vector3.h"
 #include "Matrix4.h"
 
-typedef struct {
+typedef struct Quaternion{
     float x;
     float y;
     float z;

@@ -4,7 +4,7 @@
 #include <stdbool.h>
 #include "Vector2.h"
 
-typedef struct {
+typedef struct Matrix3{
     float m[9];
 } Matrix3;
 

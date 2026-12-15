@@ -12,7 +12,7 @@
 #define GET_VEC3_MACRO(_1, _2, _3, NAME, ...) NAME
 #define Vector3(...) GET_VEC3_MACRO(__VA_ARGS__, VEC3_3, VEC3_2, VEC3_1)(__VA_ARGS__)
 
-typedef struct {
+typedef struct Vector3 {
     float x, y, z;
 }Vector3;
 
